@@ -1,0 +1,16 @@
+{
+    "name": "nodebind11-benchmarks",
+    "version": "1.0.0",
+    "description": "Benchmarks for NodeBind11",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "install": "node-gyp rebuild",
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "bindings": "^1.5.0",
+        "node-addon-api": "^7.0.0"
+    },
+    "gypfile": true
+}
